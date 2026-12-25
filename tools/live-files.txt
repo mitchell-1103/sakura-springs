@@ -17,7 +17,7 @@
 ./a/sensei.92ed2f10b7.json
 ./a/sensei_m.8379852827.webp
 ./a/sensei_n.a5c78aada9.webp
-./a/sfx.5689e91ea4.mp3
+./a/sfx.3e3935130b.mp3
 ./a/shark.d6ccac32ab.json
 ./a/shinobi.c51fb9bd74.json
 ./a/shinobi_m.8616ba95b9.webp
@@ -32,8 +32,8 @@
 ./a/surf_n_s.e8041a7a95.webp
 ./a/trees.cec482fdf8.json
 ./app.webmanifest
-./game.1abb7715fb.js
+./game.06e708c5b2.js
 ./icon.svg
 ./index.html
 ./status.json
-./style.65f18039bc.css
+./style.544d95e2b6.css
