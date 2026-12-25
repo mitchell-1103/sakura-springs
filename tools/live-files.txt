@@ -10,6 +10,7 @@
 ./a/hana.24ee65b9b8.json
 ./a/hana_m.feb5e149d1.webp
 ./a/hana_n.34694cca1b.webp
+./a/map.51f7e434f8.webp
 ./a/oni.8311fbb938.json
 ./a/oni_m.bd7bb76aa5.webp
 ./a/oni_n.0be205a376.webp
@@ -31,8 +32,8 @@
 ./a/surf_n_s.e8041a7a95.webp
 ./a/trees.cec482fdf8.json
 ./app.webmanifest
-./game.83bbc6300c.js
+./game.1abb7715fb.js
 ./icon.svg
 ./index.html
 ./status.json
-./style.87a4cf8c18.css
+./style.65f18039bc.css
