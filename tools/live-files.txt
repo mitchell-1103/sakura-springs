@@ -31,8 +31,8 @@
 ./a/surf_n_s.e8041a7a95.webp
 ./a/trees.cec482fdf8.json
 ./app.webmanifest
-./game.8373aa7a32.js
+./game.83bbc6300c.js
 ./icon.svg
 ./index.html
 ./status.json
-./style.b07ba7c2ed.css
+./style.87a4cf8c18.css
