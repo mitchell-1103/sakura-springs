@@ -2,7 +2,6 @@
 
 A ninja adventure that runs in the browser: https://mitchell-1103.github.io/sakura-springs/
 
-- `game/` is the game itself, ready to run from any web server.
-- `status.json` feeds the game's status light. `working` is true while changes are being made, and `at` is when the game last changed.
-- `tools/publish.sh` puts a new version live.
-- `tools/build.mjs` prepares the site. Every push to `main` that changes the game publishes it.
+- `game/` is the finished game, ready to run from any web server. Every push to `main` that changes it publishes it, exactly as it is.
+- `game/status.json` feeds the game's status light: `build` is the newest version, and `working` is true while changes are being made.
+- `tools/publish.sh` puts a new version live. The files of the version before it stay for one release, so a tab that is still open can finish loading.
