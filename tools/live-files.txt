@@ -127,7 +127,7 @@
 ./a/surf_n_s.e8041a7a95.webp
 ./a/trees.cec482fdf8.json
 ./app.webmanifest
-./game.b081b26861.js
+./game.709f688641.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -135,4 +135,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.f0e7d95a03.css
+./style.d83fddb30b.css
