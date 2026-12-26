@@ -13,7 +13,7 @@
 ./a/c_breath_samurai.8488c13084.webp
 ./a/c_breath_shadow.e4176ded33.webp
 ./a/c_breath_shinobi.cda03cd225.webp
-./a/c_breathcut.6a8eba22af.webp
+./a/c_breathcut.2456349e37.webp
 ./a/c_chain.7292de912b.webp
 ./a/c_chop.7012afee40.webp
 ./a/c_cinder.9a3097c700.webp
@@ -119,7 +119,7 @@
 ./a/surf_n_s.e8041a7a95.webp
 ./a/trees.cec482fdf8.json
 ./app.webmanifest
-./game.6618e9f13c.js
+./game.553116a4d7.js
 ./icon.svg
 ./index.html
 ./status.json
