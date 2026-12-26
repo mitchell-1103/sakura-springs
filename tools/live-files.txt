@@ -124,6 +124,7 @@
 ./a/i_wisp-lantern.d974e5d85a.webp
 ./a/logo.d0393edcf3.webp
 ./a/map.51f7e434f8.webp
+./a/mini.d828d19416.webp
 ./a/neon2.4e97c9087c.json
 ./a/neon2_m.301edc488a.webp
 ./a/neon2_n.b3bb664e6b.webp
@@ -167,7 +168,7 @@
 ./a/urami3_n.db21750d07.webp
 ./a/vista.ba689dbdc2.webp
 ./app.webmanifest
-./game.ee3653f38c.js
+./game.e4857fae26.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -175,4 +176,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.07eac0b90a.css
+./style.76989dfedb.css
