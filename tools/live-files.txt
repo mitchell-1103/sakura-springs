@@ -94,7 +94,7 @@
 ./a/i_wind-tabi.5c147f0e68.webp
 ./a/i_windleaf.227c49855f.webp
 ./a/i_wisp-lantern.5c0dd15bb4.webp
-./a/logo.45c92024aa.webp
+./a/logo.3a45e695bd.webp
 ./a/map.51f7e434f8.webp
 ./a/oni.8311fbb938.json
 ./a/oni_m.bd7bb76aa5.webp
@@ -119,8 +119,12 @@
 ./a/surf_n_s.e8041a7a95.webp
 ./a/trees.cec482fdf8.json
 ./app.webmanifest
-./game.950a8373b5.js
-./icon.svg
+./game.db0e4e53da.js
 ./index.html
+./ninja-16.png
+./ninja-192.png
+./ninja-32.png
+./ninja-48.png
+./ninja-512.png
 ./status.json
-./style.44e1681e76.css
+./style.25d88f8a5b.css
