@@ -159,7 +159,7 @@
 ./a/trees.cec482fdf8.json
 ./a/vista.ba689dbdc2.webp
 ./app.webmanifest
-./game.2cea28fe6d.js
+./game.e347d1316f.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -167,4 +167,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.43cf65aeca.css
+./style.d0027eb57f.css
