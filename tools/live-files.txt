@@ -83,6 +83,10 @@
 ./a/hana3_m.5e9b175194.webp
 ./a/hana3_n.5f466c7dc4.webp
 ./a/hero.c8c3fcc471.webp
+./a/hollow3.341f1eb514.bin
+./a/hollow3.39c38061e2.json
+./a/hollow3_m.d2687ca7b4.webp
+./a/hollow3_n.1890f7e1b8.webp
 ./a/i_ashen-fang.b833c60e72.webp
 ./a/i_cinder-jaw.4e6b746901.webp
 ./a/i_cinder-wrap.90c0009b50.webp
@@ -157,9 +161,13 @@
 ./a/surf_n.63ff7c8008.webp
 ./a/surf_n_s.e8041a7a95.webp
 ./a/trees.cec482fdf8.json
+./a/urami3.349e1afdf6.bin
+./a/urami3.50799d8f6b.json
+./a/urami3_m.3e8ee6806f.webp
+./a/urami3_n.db21750d07.webp
 ./a/vista.ba689dbdc2.webp
 ./app.webmanifest
-./game.e347d1316f.js
+./game.4097323ad7.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -167,4 +175,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.d0027eb57f.css
+./style.b0750560c8.css
