@@ -79,9 +79,9 @@
 ./a/g_wisp-lantern.831bcfa23e.json
 ./a/giants.6f7d0e31e2.json
 ./a/glade.ac29ff9dbf.mp3
-./a/hana3.fc749d64f1.json
-./a/hana3_m.f73627b60c.webp
-./a/hana3_n.34bbfc26c8.webp
+./a/hana3.fa0cd72cba.json
+./a/hana3_m.5e9b175194.webp
+./a/hana3_n.5f466c7dc4.webp
 ./a/hero.c8c3fcc471.webp
 ./a/i_ashen-fang.b833c60e72.webp
 ./a/i_cinder-jaw.4e6b746901.webp
@@ -137,9 +137,9 @@
 ./a/samurai2_n.7612c581a6.webp
 ./a/scales_m.8e86a565ec.webp
 ./a/scales_n.3ec7d3c4bd.webp
-./a/sensei3.1f3db65a62.json
-./a/sensei3_m.6fdee90a09.webp
-./a/sensei3_n.d884fb6383.webp
+./a/sensei3.dd51becdd0.json
+./a/sensei3_m.a31edfb9e3.webp
+./a/sensei3_n.cddf1521f2.webp
 ./a/sfx.3e3935130b.mp3
 ./a/shadow2.3c656650ef.json
 ./a/shadow2_m.52e79fd9dc.webp
@@ -159,7 +159,7 @@
 ./a/trees.cec482fdf8.json
 ./a/vista.ba689dbdc2.webp
 ./app.webmanifest
-./game.598680dc7f.js
+./game.2cea28fe6d.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -167,4 +167,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.15c085066a.css
+./style.43cf65aeca.css
