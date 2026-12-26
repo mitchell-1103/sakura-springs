@@ -119,8 +119,8 @@
 ./a/surf_n_s.e8041a7a95.webp
 ./a/trees.cec482fdf8.json
 ./app.webmanifest
-./game.85884237cf.js
+./game.950a8373b5.js
 ./icon.svg
 ./index.html
 ./status.json
-./style.7e28fa55b4.css
+./style.44e1681e76.css
