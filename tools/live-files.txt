@@ -129,6 +129,9 @@
 ./a/oni3.f632759829.json
 ./a/oni3_m.edb85efd90.webp
 ./a/oni3_n.f51e523950.webp
+./a/p_hana.747a2be7cb.webp
+./a/p_ring.d0b0dc4544.webp
+./a/p_sensei.7313eb7fa9.webp
 ./a/samurai2.7a9420145a.json
 ./a/samurai2_m.ebe5d82b42.webp
 ./a/samurai2_n.7612c581a6.webp
@@ -156,7 +159,7 @@
 ./a/trees.cec482fdf8.json
 ./a/vista.ba689dbdc2.webp
 ./app.webmanifest
-./game.399dbd3c1e.js
+./game.3c671d9235.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -164,4 +167,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.452c092891.css
+./style.e8bbfa1050.css
