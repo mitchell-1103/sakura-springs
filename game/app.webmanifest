@@ -1,1 +1,1 @@
-{"name":"Sakura Springs","short_name":"Sakura","start_url":"./","display":"fullscreen","background_color":"#0d2b2c","theme_color":"#0d2b2c","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name":"Sakura Springs","short_name":"Sakura","start_url":"./","display":"fullscreen","background_color":"#0d2b2c","theme_color":"#0d2b2c","icons":[{"src":"ninja-192.png","sizes":"192x192","type":"image/png"},{"src":"ninja-512.png","sizes":"512x512","type":"image/png"}]}
