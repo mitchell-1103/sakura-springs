@@ -59,9 +59,14 @@
 ./a/c_veil.df8234faeb.webp
 ./a/c_web.ce06a4ce51.webp
 ./a/c_wildfire.c15a0f9d12.webp
+./a/chase.6220aa4ad8.mp3
+./a/city.59e77f765d.webp
+./a/citymini.5acae55971.webp
 ./a/dojo.479ea6b407.mp3
 ./a/dragon.eefe7567eb.json
 ./a/duel.949d744308.mp3
+./a/far.29f21ed2a4.json
+./a/far.384e5df299.webp
 ./a/g_cinder-jaw.8dbf6afba6.json
 ./a/g_cloud-walkers.fad84cf0a1.json
 ./a/g_dragon-pearl.33a5160291.json
@@ -123,8 +128,8 @@
 ./a/i_windleaf.d473a91716.webp
 ./a/i_wisp-lantern.d974e5d85a.webp
 ./a/logo.d0393edcf3.webp
-./a/map.51f7e434f8.webp
-./a/mini.d828d19416.webp
+./a/map.e0e77a3248.webp
+./a/mini.21708eb0d9.webp
 ./a/neon2.4e97c9087c.json
 ./a/neon2_m.301edc488a.webp
 ./a/neon2_n.b3bb664e6b.webp
@@ -168,7 +173,7 @@
 ./a/urami3_n.db21750d07.webp
 ./a/vista.ba689dbdc2.webp
 ./app.webmanifest
-./game.e4857fae26.js
+./game.2630ad59bb.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -176,4 +181,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.76989dfedb.css
+./style.d8d09e0a1c.css
