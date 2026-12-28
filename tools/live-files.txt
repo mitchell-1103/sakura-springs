@@ -123,6 +123,7 @@
 ./a/hana3.458e0f4bd7.json
 ./a/hana3_m.1aa079f5dc.webp
 ./a/hana3_n.637d7acb5b.webp
+./a/harbor.0723e0229d.mp3
 ./a/hero.0e27d0f07f.webp
 ./a/hollow3.341f1eb514.bin
 ./a/hollow3.39c38061e2.json
@@ -239,7 +240,7 @@
 ./a/urami3_n.db21750d07.webp
 ./a/vista.ba689dbdc2.webp
 ./app.webmanifest
-./game.9730a7cae7.js
+./game.a7ecd32f21.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -247,4 +248,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.eafb4c018b.css
+./style.df9719d257.css
