@@ -70,9 +70,9 @@
 ./a/folk_child.0f0718526b.json
 ./a/folk_child_m.4fb8598d3d.webp
 ./a/folk_child_n.323466300b.webp
-./a/folk_elder.d822873029.json
-./a/folk_elder_m.96fde759c5.webp
-./a/folk_elder_n.8d2529513d.webp
+./a/folk_elder.44aa6657fe.json
+./a/folk_elder_m.d04efb69bf.webp
+./a/folk_elder_n.e1c55f3127.webp
 ./a/folk_maid.88b077bd9f.json
 ./a/folk_maid_m.d32741a113.webp
 ./a/folk_maid_n.5f88e224d7.webp
@@ -158,6 +158,9 @@
 ./a/i_wisp-lantern.d974e5d85a.webp
 ./a/logo.d0393edcf3.webp
 ./a/map.e0e77a3248.webp
+./a/mika3.8c0bceca7b.json
+./a/mika3_m.5f5d8dfc12.webp
+./a/mika3_n.3c441bff8b.webp
 ./a/mini.21708eb0d9.webp
 ./a/neon2.4e97c9087c.json
 ./a/neon2_m.301edc488a.webp
@@ -203,7 +206,7 @@
 ./a/urami3_n.db21750d07.webp
 ./a/vista.ba689dbdc2.webp
 ./app.webmanifest
-./game.d9a189e818.js
+./game.6eb90848bc.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -211,4 +214,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.7c991c57c8.css
+./style.223cd1d613.css
