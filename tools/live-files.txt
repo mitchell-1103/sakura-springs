@@ -123,7 +123,7 @@
 ./a/hana3.458e0f4bd7.json
 ./a/hana3_m.1aa079f5dc.webp
 ./a/hana3_n.637d7acb5b.webp
-./a/hero.c8c3fcc471.webp
+./a/hero.0e27d0f07f.webp
 ./a/hollow3.341f1eb514.bin
 ./a/hollow3.39c38061e2.json
 ./a/hollow3_m.d2687ca7b4.webp
@@ -184,6 +184,7 @@
 ./a/kiku3.f3531ac23f.json
 ./a/kiku3_m.053e75781d.webp
 ./a/kiku3_n.d2f4479154.webp
+./a/legend.7c9eaa378d.mp3
 ./a/logo.d0393edcf3.webp
 ./a/map.e0e77a3248.webp
 ./a/mika3.12dc426a54.json
@@ -205,8 +206,8 @@
 ./a/p_mika.3eab8b5dfb.webp
 ./a/p_ring.d0b0dc4544.webp
 ./a/p_sensei.7313eb7fa9.webp
-./a/road_city.df0c9b2cc1.webp
-./a/road_night.11dd9a5532.webp
+./a/road_city.9358cdd520.webp
+./a/road_night.0c04ec4ca5.webp
 ./a/samurai2.7a9420145a.json
 ./a/samurai2_m.ebe5d82b42.webp
 ./a/samurai2_n.7612c581a6.webp
@@ -238,7 +239,7 @@
 ./a/urami3_n.db21750d07.webp
 ./a/vista.ba689dbdc2.webp
 ./app.webmanifest
-./game.638973107a.js
+./game.9730a7cae7.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -246,4 +247,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.7b601ea279.css
+./style.eafb4c018b.css
