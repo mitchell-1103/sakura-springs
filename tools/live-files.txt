@@ -98,6 +98,7 @@
 ./a/g_ember-heart.14d1fc757d.json
 ./a/g_feast-mask.12e1b02bdf.json
 ./a/g_fox-mask.1e58a54758.json
+./a/g_furnace-crown.cbb55b6a51.json
 ./a/g_golden-leaf.f9f0a0f61b.json
 ./a/g_heron-steps.c282ec6208.json
 ./a/g_kettle-lid.d83019e136.json
@@ -140,8 +141,10 @@
 ./a/i_ember-heart.3d18d63f41.webp
 ./a/i_feast-mask.743cbfb4ef.webp
 ./a/i_fox-mask.1d057db4de.webp
+./a/i_furnace-crown.07615c1002.webp
 ./a/i_golden-leaf.9540d9464f.webp
 ./a/i_heron-steps.376bcc9639.webp
+./a/i_iron-grip.e80d4a5833.webp
 ./a/i_iron-tanto.f695156bc2.webp
 ./a/i_kettle-lid.e16bdfca42.webp
 ./a/i_kindled-fang.8b0d3dc5b7.webp
@@ -228,7 +231,7 @@
 ./a/urami3_n.db21750d07.webp
 ./a/vista.ba689dbdc2.webp
 ./app.webmanifest
-./game.35d60d884c.js
+./game.be182a3286.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -236,4 +239,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.c1838d90bd.css
+./style.d312870d7b.css
