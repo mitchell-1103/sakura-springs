@@ -240,7 +240,7 @@
 ./a/urami3_n.db21750d07.webp
 ./a/vista.ba689dbdc2.webp
 ./app.webmanifest
-./game.7a30f579c6.js
+./game.c19b0521ab.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
