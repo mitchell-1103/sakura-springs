@@ -68,6 +68,7 @@
 ./a/duel.949d744308.mp3
 ./a/far.29f21ed2a4.json
 ./a/far.384e5df299.webp
+./a/feast.21a58c533d.mp3
 ./a/folk_child.0f0718526b.json
 ./a/folk_child_m.4fb8598d3d.webp
 ./a/folk_child_n.323466300b.webp
@@ -95,6 +96,7 @@
 ./a/g_crow-mask.dcce0e1a8e.json
 ./a/g_dragon-pearl.33a5160291.json
 ./a/g_ember-heart.14d1fc757d.json
+./a/g_feast-mask.12e1b02bdf.json
 ./a/g_fox-mask.1e58a54758.json
 ./a/g_golden-leaf.f9f0a0f61b.json
 ./a/g_heron-steps.c282ec6208.json
@@ -107,6 +109,7 @@
 ./a/g_spirit-mask.586e79867e.json
 ./a/g_steam-gauge.b207d98238.json
 ./a/g_straw-sandals.83bc0914ad.json
+./a/g_violet-ribbon.278d7a9e2c.json
 ./a/g_wind-tabi.9ba62fba7e.json
 ./a/g_windleaf.a9805bf096.json
 ./a/g_wisp-lantern.831bcfa23e.json
@@ -135,6 +138,7 @@
 ./a/i_dusk-needle.235f714071.webp
 ./a/i_ember-edge.ad28f768c6.webp
 ./a/i_ember-heart.3d18d63f41.webp
+./a/i_feast-mask.743cbfb4ef.webp
 ./a/i_fox-mask.1d057db4de.webp
 ./a/i_golden-leaf.9540d9464f.webp
 ./a/i_heron-steps.376bcc9639.webp
@@ -157,12 +161,14 @@
 ./a/i_river-stone.f052f05a22.webp
 ./a/i_ronin-coat.6ef4af436c.webp
 ./a/i_rooftop-robe.893bae575d.webp
+./a/i_snuffer-hook.e8fe5e6ce3.webp
 ./a/i_spirit-mask.48f78b4c08.webp
 ./a/i_starfall-robe.d65d08b2f9.webp
 ./a/i_steam-gauge.13c15ad50c.webp
 ./a/i_straw-sandals.f4236a08d9.webp
 ./a/i_travel-robe.ea5469b811.webp
 ./a/i_verdigris-blade.36f3862f2a.webp
+./a/i_violet-ribbon.5981936d3f.webp
 ./a/i_voltline.edfbe3972e.webp
 ./a/i_warlord-mantle.27710a1e1f.webp
 ./a/i_wind-tabi.e0ed043803.webp
@@ -186,6 +192,7 @@
 ./a/oni3_n.f51e523950.webp
 ./a/p_hana.1f8638c81d.webp
 ./a/p_kiku.365e94ea1d.webp
+./a/p_mika.3eab8b5dfb.webp
 ./a/p_ring.d0b0dc4544.webp
 ./a/p_sensei.7313eb7fa9.webp
 ./a/road_city.df0c9b2cc1.webp
@@ -221,7 +228,7 @@
 ./a/urami3_n.db21750d07.webp
 ./a/vista.ba689dbdc2.webp
 ./app.webmanifest
-./game.31c49b4102.js
+./game.35d60d884c.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -229,4 +236,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.e0275966ca.css
+./style.c1838d90bd.css
