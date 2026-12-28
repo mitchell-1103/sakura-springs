@@ -240,7 +240,7 @@
 ./a/urami3_n.db21750d07.webp
 ./a/vista.ba689dbdc2.webp
 ./app.webmanifest
-./game.771aadef40.js
+./game.7a30f579c6.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -248,4 +248,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.df9719d257.css
+./style.4167fd1a20.css
