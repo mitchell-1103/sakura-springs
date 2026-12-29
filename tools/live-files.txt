@@ -1,9 +1,11 @@
 ./.nojekyll
 ./a/anims.e58e5fbc9b.json
 ./a/bamboo.5a1d500788.mp3
+./a/banner.4f0608550b.mp3
 ./a/bay.4c7afccec2.mp3
 ./a/bay.bf80f97b05.webp
 ./a/baymini.02a2ae0f63.webp
+./a/blades.97f79a0807.mp3
 ./a/blossom.6a8e2cd992.webp
 ./a/boss.1c32ebfbeb.mp3
 ./a/c_answer.c12502791e.webp
@@ -77,9 +79,13 @@
 ./a/corsair3.3a79da4c7f.json
 ./a/corsair3_m.a50693d1e7.webp
 ./a/corsair3_n.83d1648a5e.webp
+./a/creep.0a43fe30a4.mp3
+./a/dawn.b38dc13ad2.mp3
 ./a/dojo.479ea6b407.mp3
 ./a/dragon.eefe7567eb.json
 ./a/duel.949d744308.mp3
+./a/ember.17d025faf7.mp3
+./a/faded.245cfde5e0.mp3
 ./a/far.29f21ed2a4.json
 ./a/far.384e5df299.webp
 ./a/feast.21a58c533d.mp3
@@ -133,6 +139,7 @@
 ./a/g_wind-tabi.9ba62fba7e.json
 ./a/g_windleaf.a9805bf096.json
 ./a/g_wisp-lantern.831bcfa23e.json
+./a/giant.446ba9858a.mp3
 ./a/giants.6f7d0e31e2.json
 ./a/glade.ac29ff9dbf.mp3
 ./a/goro3.63deee0bb8.json
@@ -147,6 +154,7 @@
 ./a/hollow3.39c38061e2.json
 ./a/hollow3_m.d2687ca7b4.webp
 ./a/hollow3_n.1890f7e1b8.webp
+./a/homeward.697f022000.mp3
 ./a/i_anchor-blade.c8939e4344.webp
 ./a/i_ashen-fang.b833c60e72.webp
 ./a/i_bellows-coat.6c13813456.webp
@@ -215,6 +223,7 @@
 ./a/kiku3_m.053e75781d.webp
 ./a/kiku3_n.d2f4479154.webp
 ./a/legend.7c9eaa378d.mp3
+./a/lights.e8d5a9ff49.mp3
 ./a/logo.d0393edcf3.webp
 ./a/map.e0e77a3248.webp
 ./a/mika.4d1d3097d7.mp3
@@ -229,6 +238,7 @@
 ./a/none2.9cdb5d26f5.json
 ./a/none2_m.5defb29643.webp
 ./a/none2_n.cc64b1caeb.webp
+./a/omen.6b2416216b.mp3
 ./a/onecut.92901c4ce7.mp3
 ./a/oni3.2f7200ea74.json
 ./a/oni3_m.edb85efd90.webp
@@ -238,16 +248,20 @@
 ./a/p_hana.5c65483b16.webp
 ./a/p_kiku.96f2324d8e.webp
 ./a/p_mika.68fac3b14e.webp
+./a/p_none.c26efc1bc3.webp
 ./a/p_ren.63fc80b376.webp
 ./a/p_ring.d0b0dc4544.webp
 ./a/p_sensei.7313eb7fa9.webp
+./a/p_someone.561624fd73.webp
 ./a/p_soot.58f0fa477e.webp
+./a/pranks.944b64487f.mp3
 ./a/ren3.adb21f0e26.json
 ./a/ren3_m.d51cb9a5d0.webp
 ./a/ren3_n.af1a50eb73.webp
 ./a/road_city.9358cdd520.webp
 ./a/road_harbor.bc29d64335.webp
 ./a/road_night.0c04ec4ca5.webp
+./a/rooftops.712319b2ba.mp3
 ./a/samurai2.3f4e14cd56.json
 ./a/samurai2_m.ebe5d82b42.webp
 ./a/samurai2_n.7612c581a6.webp
@@ -276,6 +290,7 @@
 ./a/surf_c_s.fd13f00733.webp
 ./a/surf_n.63ff7c8008.webp
 ./a/surf_n_s.e8041a7a95.webp
+./a/titan.f3ae86c925.mp3
 ./a/trees.cec482fdf8.json
 ./a/undertow.1a3677b3e1.mp3
 ./a/urami3.349e1afdf6.bin
@@ -283,8 +298,10 @@
 ./a/urami3_m.3e8ee6806f.webp
 ./a/urami3_n.db21750d07.webp
 ./a/vista.ba689dbdc2.webp
+./a/voyage.9371d7c1c2.mp3
+./a/whistle.48a658dca8.mp3
 ./app.webmanifest
-./game.1318cf8d51.js
+./game.d102ec2365.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -292,4 +309,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.68d81a5f3d.css
+./style.5c065b0db4.css
