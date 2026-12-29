@@ -275,10 +275,12 @@
 ./a/shadow2_m.52e79fd9dc.webp
 ./a/shadow2_n.2216388885.webp
 ./a/shark.d6ccac32ab.json
+./a/shield.17b3a8bfec.mp3
 ./a/shinobi2.dca217010b.json
 ./a/shinobi2_m.d577415082.webp
 ./a/shinobi2_n.d9a07aa65d.webp
 ./a/shrine.8d385ff594.mp3
+./a/smoke.703f692ac4.webp
 ./a/soot3.42fcb2df31.json
 ./a/soot3_m.0d40586161.webp
 ./a/soot3_n.29dbcd4289.webp
@@ -301,7 +303,7 @@
 ./a/voyage.9371d7c1c2.mp3
 ./a/whistle.48a658dca8.mp3
 ./app.webmanifest
-./game.d102ec2365.js
+./game.133a5a1b0e.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
@@ -309,4 +311,4 @@
 ./ninja-48.png
 ./ninja-512.png
 ./status.json
-./style.5c065b0db4.css
+./style.3dc2b6e131.css
