@@ -330,7 +330,7 @@
 ./a/voyage.9371d7c1c2.mp3
 ./a/whistle.48a658dca8.mp3
 ./app.webmanifest
-./game.e2829620c5.js
+./game.e04c132d0f.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
