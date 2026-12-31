@@ -240,12 +240,12 @@
 ./a/legend.7c9eaa378d.mp3
 ./a/lights.e8d5a9ff49.mp3
 ./a/logo.d0393edcf3.webp
-./a/map.e0e77a3248.webp
+./a/map.fb05b0012d.webp
 ./a/mika.4d1d3097d7.mp3
 ./a/mika3.d447f2445d.json
 ./a/mika3_m.0cb6a903f1.webp
 ./a/mika3_n.a50f3879ce.webp
-./a/mini.21708eb0d9.webp
+./a/mini.0d70a23b6b.webp
 ./a/moor.5284aafe7a.webp
 ./a/moor.ab1145a423.mp3
 ./a/moormini.ab5f0d4651.webp
@@ -330,7 +330,7 @@
 ./a/voyage.9371d7c1c2.mp3
 ./a/whistle.48a658dca8.mp3
 ./app.webmanifest
-./game.92511a8dad.js
+./game.b1a18b58db.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
