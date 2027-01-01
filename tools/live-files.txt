@@ -225,11 +225,11 @@
 ./a/i_straw-sandals.23622aa52e.webp
 ./a/i_tide-blade.3e87bb0f58.webp
 ./a/i_tide-crown.1f57e26bec.webp
-./a/i_travel-robe.b98a7e9a0a.webp
+./a/i_travel-robe.1a386de61a.webp
 ./a/i_verdigris-blade.b0fc9d93aa.webp
 ./a/i_violet-ribbon.5981936d3f.webp
 ./a/i_voltline.39d4fb1748.webp
-./a/i_warlord-mantle.ae035ca955.webp
+./a/i_warlord-mantle.d71ed29ccf.webp
 ./a/i_wave-walkers.b43032d3d4.webp
 ./a/i_wind-tabi.8a4ef65c5a.webp
 ./a/i_windleaf.d473a91716.webp
@@ -330,7 +330,7 @@
 ./a/voyage.9371d7c1c2.mp3
 ./a/whistle.48a658dca8.mp3
 ./app.webmanifest
-./game.9e8d3fae31.js
+./game.76b6bc4d4e.js
 ./index.html
 ./ninja-16.png
 ./ninja-192.png
